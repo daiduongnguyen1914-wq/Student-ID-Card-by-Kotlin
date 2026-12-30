@@ -2,7 +2,5 @@
 
 Clone Hust ID Card by Kotlin
 
-DeKaiSer
-
 
 
